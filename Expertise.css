@@ -1,0 +1,156 @@
+  body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+      color: #222;
+    }
+
+    /* Navbar */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      border-bottom: 1px solid #ddd;
+      position: sticky;
+      top: 0;
+      background: white;
+      z-index: 1;
+    }
+
+
+
+    /* Section General */
+    section {
+      padding: 60px 80px;
+    }
+
+    /* Areas of Expertise */
+    .expertise {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 40px;
+    }
+
+    .expertise h2 {
+      font-size: 28px;
+      margin: 0;
+    }
+
+    .expertise p {
+      max-width: 400px;
+      color: #555;
+    }
+    .image-container{
+      width: 85rem;
+      height: 35rem;
+    }
+
+    .image-container img {
+      width:85rem;
+      height: 35rem;
+      /* max-width: 1000px; */
+      border-radius: 8px;
+    }
+
+    /* We Serve */
+    .we-serve {
+      display: flex;
+      /* justify-content:; */
+      align-items: flex-start;
+      gap: 40px;
+      margin-bottom: 3rem;
+    }
+
+    .we-serve img {
+      width: 30rem;
+      border-radius: 8px;
+      margin-left: 25rem;
+
+    }
+
+    .industries {
+      columns: 2;
+      column-gap: 40px;
+      list-style: circle;
+      padding: 0;
+      margin: 0;
+    }
+
+    .industries li {
+      margin-bottom: 10px;
+      color: #444;
+    }
+
+    /* Featured Projects */
+    .projects-section {
+      background: #111;
+     /* display:grid;
+     grid-template-columns: repeat(3,rem);
+     grid-template-rows: repeat(2,1rem); */
+    margin: 0rem;
+    }
+
+    .projects-header {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 40px;
+    }
+
+    .projects-grid {
+      display: flex;
+      gap: 13rem;
+    }
+
+    .project-card {
+      background: #333;
+      border-radius: 8px;
+      min-width: 250px;
+      max-width: 300px;
+     
+    }
+
+    .project-card img {
+      width: 100%;
+      border-radius: 6px;
+      margin-bottom: 10px;
+       transition:0.3s;
+    }
+
+    .project-card h4 {
+      /* margin: 5px 0; */
+      font-size: 16px;
+      font-weight: bold;
+      color: #fff;
+      padding: 10px;
+    }
+    .img:hover{
+      transform: scale(1,1);
+    }
+
+    /* Footer */
+    footer {
+      background: #d35400;
+      /* color: white; */
+      padding: 30px 80px;
+      /* display: flex; */
+      justify-content: space-between;
+      /* flex-wrap: wrap; */
+      font-size: 14px;
+    }
+
+    footer div {
+      margin-bottom: 15px;
+    }
+
+    footer a {
+      color:black;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
